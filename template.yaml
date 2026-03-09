@@ -371,3 +371,44 @@ Resources:
       FunctionName: P5_register
       CodeUri: ./src
 
+  P5contactFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_contact
+      CodeUri: ./src
+
+  p5employeecreationFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_employee_creation
+      CodeUri: ./src
+
+  p5employeeLoginChangePasswordFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_employeeLogin_change_password
+      CodeUri: ./src
+
+  P5employeesaboutUsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_employees_aboutUs
+      CodeUri: ./src
+
+  P5HRMSaddemployeeFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_add_employee
+      CodeUri: ./src
+
+  P5HRMSallemployeeFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_all_employee
+      CodeUri: ./src
+
+  p5HRMSloginFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5HRMS_login
+      CodeUri: ./src
