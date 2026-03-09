@@ -1,0 +1,373 @@
+﻿AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: Simple Lambda-only SAM template generated from P5HRMS and P5Web OpenAPI files.
+
+Globals:
+  Function:
+    Runtime: nodejs24.x
+    MemorySize: 128
+    Timeout: 10
+    Architectures: [x86_64]
+    Handler: index.handler
+
+Resources:
+  testLvFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: testLv
+      CodeUri: ./src
+
+  P5HRMSWithdrawLeaveFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_WithdrawLeave
+      CodeUri: ./src
+
+  P5HRMSAddProjectsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_AddProjects
+      CodeUri: ./src
+
+  P5HRMSGetParticularEmployeeLeavesFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_GetParticularEmployeeLeaves
+      CodeUri: ./src
+
+  P5HRMSUpdateLeaveStatusFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_UpdateLeaveStatus
+      CodeUri: ./src
+
+  P5HRMSDeleteTaskFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_DeleteTask
+      CodeUri: ./src
+
+  P5HRMSDeleteLeaveByAdminFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_DeleteLeaveByAdmin
+      CodeUri: ./src
+
+  P5HRMSDeleteSalarySlipFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_DeleteSalarySlip
+      CodeUri: ./src
+
+  P5HRMSApplyForLeaveFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_ApplyForLeave
+      CodeUri: ./src
+
+  P5HRMSGetParticularTasksFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_GetParticularTasks
+      CodeUri: ./src
+
+  P5HRMSDeleteProjectFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_DeleteProject
+      CodeUri: ./src
+
+  p5adminloginFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_admin_login
+      CodeUri: ./src
+
+  P5HRMSGetSalarySlipOfParticularEmployeeFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_GetSalarySlipOfParticularEmployee
+      CodeUri: ./src
+
+  P5HRMSGetAllProjectsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_GetAllProjects
+      CodeUri: ./src
+
+  P5HRMSUploadSalarySlipFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_UploadSalarySlip
+      CodeUri: ./src
+
+  P5HRMSEditProjectFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_EditProject
+      CodeUri: ./src
+
+  P5HRMSGetAllLeavesFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_GetAllLeaves
+      CodeUri: ./src
+
+  p5employeeloginFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_employee_login
+      CodeUri: ./src
+
+  P5HRMSGetAllEmployeeSalarySlipsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_GetAllEmployeeSalarySlips
+      CodeUri: ./src
+
+  P5HRMSEditTaskFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_EditTask
+      CodeUri: ./src
+
+  P5HRMSGetAllTasksFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_GetAllTasks
+      CodeUri: ./src
+
+  P5HRMSCreateTaskFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5HRMS_CreateTask
+      CodeUri: ./src
+
+  P5HRMSAuthorizerFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_HRMS_Authorizer
+      CodeUri: ./src
+
+  SamriddhiInvalidationCacheFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: SamriddhiInvalidationCache
+      CodeUri: ./src
+
+  P5employeedeletionFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_employee_deletion
+      CodeUri: ./src
+
+  p5loginFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_login
+      CodeUri: ./src
+
+  P5clientdeletionFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_client_deletion
+      CodeUri: ./src
+
+  P5servicescanFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_service_scan
+      CodeUri: ./src
+
+  p5listOfinternsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_listOf_interns
+      CodeUri: ./src
+
+  p5aboutUsemployeescanFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_aboutUs_employee_scan
+      CodeUri: ./src
+
+  P5blogsuploadsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_blogs_uploads
+      CodeUri: ./src
+
+  p5addinternsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_add_interns
+      CodeUri: ./src
+
+  blogpresignedFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: blog_presigned
+      CodeUri: ./src
+
+  P5employeeLoginFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_employee_Login
+      CodeUri: ./src
+
+  p5updateinternsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_update_interns
+      CodeUri: ./src
+
+  P5servicedeletionFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_service_deletion
+      CodeUri: ./src
+
+  P5clientsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_clients
+      CodeUri: ./src
+
+  p5getallhackathonFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_get_all_hackathon
+      CodeUri: ./src
+
+  P5employeegetFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_employee_get
+      CodeUri: ./src
+
+  P5clientlogoUrlupdateFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_client_logoUrl_update
+      CodeUri: ./src
+
+  p5employeeimageupdateFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_employee_image_update
+      CodeUri: ./src
+
+  P5serviceuploadpostFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_service_upload_post
+      CodeUri: ./src
+
+  p5hackathonFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_hackathon
+      CodeUri: ./src
+
+  P5clientscanFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_client_scan
+      CodeUri: ./src
+
+  dreamcatchersenquiryFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: dream_catchers_enquiry
+      CodeUri: ./src
+
+  p5billingFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_billing
+      CodeUri: ./src
+
+  p5hackathongetselectedcandidatesFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_hackathon_get_selected_candidates
+      CodeUri: ./src
+
+  P5careerdeletionFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_career_deletion
+      CodeUri: ./src
+
+  dreamcatcherssendemailFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: dream_catchers_send_email
+      CodeUri: ./src
+
+  P5serviceupdateFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_service_update
+      CodeUri: ./src
+
+  P5careeruploadFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_career_upload
+      CodeUri: ./src
+
+  P5clientupdateFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_client_update
+      CodeUri: ./src
+
+  P5careerscanFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_career_scan
+      CodeUri: ./src
+
+  P5EmployeescanFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_Employee_scan
+      CodeUri: ./src
+
+  employeeregistrationFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: employee_registration
+      CodeUri: ./src
+
+  p5particularinternsdataFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_particular_interns_data
+      CodeUri: ./src
+
+  P5employeeupdateFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_employee_update
+      CodeUri: ./src
+
+  p5deleteinternsFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: p5_delete_interns
+      CodeUri: ./src
+
+  P5careerupdateFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_career_update
+      CodeUri: ./src
+
+  P5registerFn:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: P5_register
+      CodeUri: ./src
+
